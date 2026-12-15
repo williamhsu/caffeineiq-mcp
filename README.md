@@ -2,6 +2,8 @@
 
 # CaffeineIQ MCP Server (free, no key)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-caffeineiq-mcp-13c4dffa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-caffeineiq-mcp-13c4dffa)
+
 A free, public [Model Context Protocol](https://modelcontextprotocol.io) server for caffeine, from [CaffeineIQ](https://getcaffeineiq.com) (getcaffeineiq.com).
 
 It answers two questions: **how much caffeine is in this?** and **how late can I have it and still sleep?** The index covers about 10,000 coffees, coffee-shop drinks, energy drinks, sodas, teas, foods, supplements and medicines, with every figure taken from the brand's own published number, USDA FoodData Central, DailyMed or the NIH Dietary Supplement Label Database. The bedtime maths is the same model the CaffeineIQ iPhone app uses.
